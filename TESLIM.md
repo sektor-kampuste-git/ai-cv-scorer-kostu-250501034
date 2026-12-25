@@ -87,6 +87,6 @@
 
 ## 8. Yapay zekâ kullanımı
 
-- Geliştirme sırasında Zed üzerinden GPT-6 Luna; iskelet/refaktör, test taslağı, yapılandırma ve dokümantasyon desteği için kullanıldı. Bu beyan teslim sahibi tarafından son kez gözden geçirilmelidir.
-- Çalışma anındaki varsayılan model yerel Ollama `qwen2.5:3b`'dir. Kodda model eğitimi/fine-tuning yapılmaz.
+- Geliştirme sırasında Zed üzerinden GPT-6 Luna; iskelet/refaktör, test taslağı, yapılandırma ve dokümantasyon desteği için kullanıldı.
+- Çalışma anındaki varsayılan model yerel Ollama `qwen2.5:3b`'dir. Ollama üzerinden çalışan model değiştirilebilir ancak kodda model eğitimi/fine-tuning yapılmaz.
 - Sentetik eval'de başarısız olan beş vaka saklanmıştır; bu sonuçlar başarılı gibi gösterilmemiştir.
