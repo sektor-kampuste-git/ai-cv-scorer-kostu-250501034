@@ -1,0 +1,16 @@
+Junior Java Developer
+
+We are looking for a junior developer to help build and maintain backend services.
+
+Requirements:
+- Experience with Java.
+- Familiarity with Spring Boot and REST APIs.
+- Understanding of relational databases, preferably PostgreSQL.
+- Ability to write unit tests.
+- Familiarity with Git and collaborative code review.
+
+Nice to have:
+- Experience with React.
+- A degree in computer science or a related field.
+
+The role includes implementing features, fixing bugs, writing tests, and participating in code reviews.

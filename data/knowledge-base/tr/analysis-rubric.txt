@@ -1,0 +1,18 @@
+# CV ve iş tanımı kanıt karşılaştırma ilkeleri
+
+Bu belge, raporlamayı tutarlı kılmak için proje tarafından hazırlanmış bir referanstır. İş tanımında bulunmayan şartları eklemek veya aday seçimi yapmak için kullanılamaz.
+
+## Her iş ölçütü için durum
+
+- **Kanıt bulundu:** CV, iş tanımındaki ölçütle doğrudan ilgili bir beceri, deneyim veya yeterlilik belirtiyor. Kısa bir CV alıntısı veya yakın bir aktarım ekle.
+- **Kısmi / belirsiz kanıt:** CV'de ilgili olabilecek bir ifade var ama ölçütü açıkça doğrulamıyor. Belirsiz olanı açıkça belirt.
+- **Belirtilmemiş:** CV bu ölçüt hakkında bilgi vermiyor. Bunu adayın bu yeterliliğe sahip olmadığının kanıtı gibi sunma.
+
+## Karşılaştırma kuralları
+
+1. İş tanımındaki zorunlu ve tercih edilen ölçütleri ayrı tut. Tercih edilen bir ölçütü zorunlu gibi değerlendirme.
+2. Her olumlu bulgu için CV'den kanıt göster. Yalnızca iş unvanından, okul adından veya kıdem yılından beceri seviyesi çıkarma.
+3. CV'de olmayan bilgi için tahmin yürütme. Çelişkili veya anlaşılmayan bilgiyi insan incelemesine bırak.
+4. Yaş, cinsiyet, etnik köken, uyruk, engellilik, din, aile durumu, fotoğraf, isim ve iletişim bilgilerini değerlendirme. Kişisel özellik içeren bir iş şartını puanlamak yerine insan incelemesine işaretle.
+5. Rapor, CV'de yazanların iş tanımındaki ölçütlere göre görünürlüğünü açıklar; işe alım tavsiyesi, aday sıralaması veya doğrulanmış yeterlilik ölçümü değildir.
+6. Bu proje şu anda kalibre edilmiş sayısal skor üretmez. RAG referanslarından sayı veya ağırlık uydurma.

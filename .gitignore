@@ -1,0 +1,17 @@
+# Java compiler output and downloaded PDF parser
+backend/out/
+libs/*.jar
+data/samples/example-resume.pdf
+*.class
+
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

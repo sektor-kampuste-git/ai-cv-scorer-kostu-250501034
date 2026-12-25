@@ -1,0 +1,13 @@
+# Interpreting job-criterion types
+
+Use these notes only to classify criteria actually present in the job description. They do not create new requirements or turn missing CV information into negative evidence.
+
+- **Required / must-have:** Mark a criterion required only when the job description explicitly says it is mandatory.
+- **Preferred / nice-to-have:** Treat a criterion described as an advantage as preferred, not required.
+- **Experience duration:** Preserve any stated number of years. Do not calculate an exact duration from ambiguous CV dates; request human review.
+- **Education and certifications:** Include only job-related conditions present in the job description. Do not assume an unlisted degree or certificate.
+- **Responsibilities:** Describe duties and relevant evidence; do not treat the job's duties as work the candidate has already performed.
+- **Transferable skills:** If a related technology or task is documented, describe it as potentially relevant evidence. Do not treat two technologies as identical.
+- **Vague criteria:** For phrases such as “good communication,” avoid definitive conclusions from ambiguous CV text. Explain what information is missing.
+
+If the job description does not clearly say whether a criterion is required or preferred, mark its priority unspecified rather than guessing.

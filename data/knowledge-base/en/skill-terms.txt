@@ -1,0 +1,77 @@
+# Cross-industry English and Turkish skill terminology
+
+This glossary covers common terminology across several job families. It is a retrieval aid, not a qualification database or a skills checklist. A term or synonym in a CV is not proof of competence: require relevant work, scope, proficiency, and context written in the CV. Preserve distinctions below; do not infer a license, degree, seniority, duration, or outcome.
+
+## Software, data, cloud, and security
+
+- **Frontend / front-end** concerns the user-facing part of software; **backend / back-end** concerns server-side behavior. **Full-stack** generally means work across both, but verify the CV examples rather than inferring it from one side.
+- **UI (user interface)** and **UX (user experience)** are related but distinct disciplines. UI work alone does not establish UX research or usability-testing experience.
+- **API development** and **API integration** are different tasks: building an API is not the same as consuming another service's API.
+- **Software testing**, **quality assurance (QA)**, and **quality control (QC)** overlap in some contexts but are not interchangeable job scopes.
+- **Unit testing**, **integration testing**, and **end-to-end testing** cover different test scopes. “Testing” alone does not prove experience with each.
+- **Continuous integration (CI)** and **continuous delivery/deployment (CD)** are related parts of CI/CD; one tool mention does not prove ownership of a complete pipeline.
+- **Git** is version control; **GitHub** and **GitLab** host repositories and add collaboration workflows. Mentioning one does not prove expertise in the others.
+- **SQL** is a query language; **PostgreSQL**, **MySQL**, and **SQL Server** are database products. Generic SQL use does not establish production experience with a particular product.
+- **Business intelligence (BI)**, **reporting**, and **data analytics** are related. Building a dashboard does not by itself prove statistical analysis or data-engineering experience.
+- **ETL/ELT**, data pipelines, and data visualization are distinct activities. **Power BI** and **Tableau** are BI tools, not synonyms for analytics as a whole.
+- **Machine learning (ML)** is a subset of **artificial intelligence (AI)**; using an AI-enabled product does not establish model development or ML engineering.
+- **Cloud architecture**, cloud operations, and using a cloud-hosted application are different levels of experience. Name the platform and work performed when stated.
+- **Cybersecurity**, **information security**, penetration testing, and security operations are related fields, not interchangeable qualifications. Do not infer authorization or certification.
+
+## Sales, business, marketing, and customer operations
+
+- **Sales operations / sales ops** supports sales processes and reporting; **sales planning** sets or coordinates targets and plans. Related duties should not be treated as identical without CV evidence.
+- **Sales forecasting** (tahmin) estimates future sales; **demand planning** estimates product or service demand and may include supply inputs. The terms overlap but are not synonyms in every role.
+- **Quota attainment** / target attainment (hedef gerçekleşmesi) is performance against a stated target; do not calculate it unless the CV gives enough figures and context.
+- **Sales pipeline management** (satış fırsat hattı yönetimi) tracks opportunities; it is not the same as general customer relationship management.
+- **Account management** (müşteri/hesap yönetimi) and **key account management** (ana müşteri yönetimi) are related; key-account scope should not be inferred from ordinary customer contact.
+- **CRM** manages customer and sales relationships; **ERP** supports broader business operations. Experience with one does not prove experience with the other or with a named product such as SAP.
+- **Customer support/service** resolves customer issues; **customer success** commonly focuses on adoption and ongoing value. Verify the duties rather than equating the titles.
+- **Market research**, **marketing strategy**, **campaign execution**, and **marketing analytics** are distinct activities. A campaign mention alone does not verify measurement or strategy ownership.
+- **Pricing**, **promotion planning**, and **revenue management** can overlap, but each requires evidence of the actual responsibility and decision authority.
+- **Stakeholder management**, negotiation, communication, and persuasion are broad competencies; a job title alone is not evidence for them.
+
+## Finance, accounting, and administration
+
+- **Bookkeeping** records transactions; **accounting** includes broader classification and reporting responsibilities. Do not infer closing, audit, or tax expertise from data entry.
+- **Accounts payable (AP)** / **borçlar** and **accounts receivable (AR)** / **alacaklar** are distinct workflows.
+- **Reconciliation** (mutabakat) compares records; it is not automatically an external **audit** or assurance engagement.
+- **Budgeting**, **financial planning**, **cash-flow forecasting**, and **financial analysis** are related but different activities. Preserve which one the CV documents.
+- **Payroll** / **bordro** administration is not the same as broader human-resources management.
+- **Tax preparation**, tax compliance, and legal/tax advice require distinct scope and credentials where applicable; do not infer authorization.
+- **Procurement** / **satın alma** concerns sourcing and purchasing; it is related to but distinct from inventory and warehouse operations.
+
+## Education, teaching, and training
+
+- **Lesson planning** (ders planlama), **curriculum development** (müfredat geliştirme), and **instructional design** (öğretim tasarımı) are related but distinct.
+- **Classroom management** (sınıf yönetimi) is not the same as school administration or student counseling.
+- **Formative assessment** (biçimlendirici değerlendirme) monitors learning during instruction; **summative assessment** (sonuç değerlendirmesi) evaluates learning at a checkpoint or endpoint.
+- **Differentiated instruction** (farklılaştırılmış öğretim) adapts instruction; it does not by itself establish special-education licensure or an individualized education-plan qualification.
+- **Learning management system (LMS)** administration and online teaching are related but different tasks.
+- **Tutoring**, classroom teaching, teacher training, and academic advising are distinct scopes. A teaching certificate, degree, or subject authorization must be explicitly documented and human-verified.
+
+## Healthcare and care services
+
+- **Patient care** (hasta bakımı), **clinical documentation** (klinik kayıt), **triage** (triyaj), and **care coordination** (bakım koordinasyonu) describe different duties; preserve the exact scope.
+- A healthcare job title, course, or support role does not establish clinical licensure, independent-practice authority, diagnosis, or treatment experience. Verify credentials with an authorized human process.
+- **Health administration** and clinical practice are distinct. Do not infer clinical skills from administrative experience.
+
+## Supply chain, manufacturing, and engineering
+
+- **Supply-chain coordination** (tedarik zinciri koordinasyonu), **logistics** (lojistik), **procurement** (satın alma), **inventory control** (stok kontrolü), and **warehouse operations** (depo operasyonları) are connected but distinct functions.
+- **Production planning** (üretim planlama) and **demand planning** (talep planlama) coordinate different sides of supply and demand; do not collapse them into one skill.
+- **Quality assurance (QA)** focuses on planned processes; **quality control (QC)** focuses on inspection/testing of outputs. Local usage may vary, so retain the CV's own wording.
+- **Lean**, **Six Sigma**, and **continuous improvement** are related methodologies, not interchangeable credentials. Do not infer a belt or certification from participation alone.
+- **CAD**, drafting, and engineering design are related tools/tasks; identify the named software and actual work where documented.
+- **Preventive maintenance**, repair, and reliability engineering are different scopes even when they involve the same equipment.
+
+## Design, media, human resources, and project work
+
+- **Graphic design**, **visual design**, **UX research**, **UI design**, and **content design** are related creative roles, not interchangeable skills.
+- **Wireframing**, **prototyping**, and **usability testing** are different stages of product/design work.
+- **Recruitment/talent acquisition**, **employee relations**, **HR operations**, and **people analytics** are distinct human-resources functions.
+- **Project management** coordinates delivery of a defined project; **product management** guides a product's direction and lifecycle. Do not treat the titles as synonyms.
+- **Agile**, **Scrum**, and **Kanban** are related approaches/frameworks. Attending ceremonies does not by itself prove facilitation or team-lead experience.
+- **Compliance** describes adherence to specified rules; it does not automatically prove legal expertise or authority to provide legal advice.
+
+Preserve named tools, certifications, proficiency levels, dates, and outcomes. The job description defines which criteria matter. This glossary must never create a new job requirement, turn absence of a term into proof of inability, or replace exact CV evidence and human review.

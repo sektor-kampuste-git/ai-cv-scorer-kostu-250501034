@@ -1,0 +1,18 @@
+# CV-to-job evidence comparison principles
+
+This reference supports consistent reporting only. Do not invent requirements that are absent from the job description or treat missing CV information as proof of inability.
+
+## Status for each job criterion
+
+- **Evidence found:** The CV explicitly describes a relevant skill, experience, or qualification. Include a short verbatim CV excerpt.
+- **Partial evidence:** The CV contains a potentially relevant but incomplete or ambiguous statement. Explain what remains unclear.
+- **Not stated:** The CV provides no information about this criterion. Do not present absence of information as proof that the person lacks the skill.
+- **Human review:** Use when evidence is ambiguous, contradictory, potentially sensitive, or cannot safely be assessed automatically.
+
+## Comparison principles
+
+1. Keep required and preferred criteria distinct. Do not turn preferred criteria into mandatory ones.
+2. Support each positive finding with exact text from the CV. Do not infer skill from a job title, school name, or years of service alone.
+3. Do not guess missing information. Leave contradictory or unclear statements for human review.
+4. Do not evaluate age, gender, ethnicity, nationality, disability, religion, family status, photo, name, or contact details. Mark criteria that request personal or protected attributes for human review.
+5. The report describes evidence documented in the CV against this job description. It is not a hiring recommendation, candidate ranking, or verified measure of ability.

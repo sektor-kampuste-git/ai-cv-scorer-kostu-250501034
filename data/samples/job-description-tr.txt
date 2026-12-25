@@ -1,0 +1,16 @@
+Junior Java Geliştirici
+
+Backend servislerinin geliştirilmesine ve bakımına yardımcı olacak bir junior geliştirici arıyoruz.
+
+Gereklilikler:
+- Java ile yazılım geliştirme deneyimi.
+- Spring Boot ve REST API bilgisi.
+- İlişkisel veritabanları, tercihen PostgreSQL, bilgisi.
+- Birim testi yazabilme.
+- Git ve ekip içi kod incelemesi deneyimi.
+
+Tercih edilen:
+- React deneyimi.
+- Bilgisayar mühendisliği veya ilgili alanda lisans eğitimi.
+
+Görevler özellik geliştirme, hata düzeltme, test yazma ve kod incelemelerine katılmayı içerir.

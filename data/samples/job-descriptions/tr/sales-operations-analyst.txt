@@ -1,0 +1,16 @@
+SATIŞ OPERASYONLARI ANALİSTİ — KURMACA İŞ İLANI
+
+Küçük bir iş geliştirme ekibini destekleyecek satış operasyonları analisti arıyoruz.
+
+Zorunlu:
+- CRM sistemindeki müşteri ve fırsat kayıtlarını doğru biçimde güncel tutmak.
+- Satış faaliyetleri ve fırsat hattı durumunu elektronik tablolarla özetlemek.
+- Bilgi taleplerini satış ekibiyle koordine etmek.
+- Veri sınırlamalarını ve raporlama varsayımlarını açıklamak.
+
+Tercih edilen:
+- İş verilerini almak veya karşılaştırmak için SQL kullanımı.
+- Bir iş zekâsı aracıyla düzenli gösterge panelleri hazırlama.
+- Satış süreçlerini veya CRM iş akışlarını belgeleme deneyimi.
+
+Görevler kayıtları kontrol etme, haftalık rapor hazırlama ve raporlama tutarlılığını geliştirmeye yardımcı olmayı içerir.

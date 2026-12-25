@@ -1,0 +1,13 @@
+# İş tanımındaki ölçüt türlerini yorumlama
+
+Bu notlar yalnızca iş tanımında gerçekten bulunan ölçütleri sınıflandırmaya yardımcı olur. Yeni şart yaratmaz ve CV'deki eksik bilgiyi olumsuz kanıt saymaz.
+
+- **Zorunlu / required / must-have:** İş tanımında açıkça zorunlu olduğu yazan ölçüt. Raporda zorunlu olarak işaretle.
+- **Tercih edilen / preferred / nice-to-have:** İş tanımında avantaj olarak belirtilen ölçüt. Zorunlu şartla karıştırma.
+- **Deneyim süresi:** İş tanımında yıl sayısı verilmişse bunu aynen aktar. CV'deki tarih aralıkları belirsizse süreyi kesin hesaplama; insan incelemesine bırak.
+- **Eğitim ve sertifika:** Yalnızca iş tanımında geçen, işle ilgili koşulları listele. CV'de yazmayan diplomayı veya sertifikayı varsayma.
+- **Sorumluluk / görev:** Yapılacak işi ve ilgili kanıt örneklerini gösterir; görev metnini adayın zaten yaptığı iş gibi değerlendirme.
+- **Aktarılabilir beceri:** Benzer bir teknoloji veya görevle ilgili kanıt varsa bunu “olası ilgili kanıt” olarak açıkla; iki teknolojiyi aynı kabul etme.
+- **Muğlak şart:** “İyi iletişim” gibi ölçülebilir açıklaması olmayan ifadelerde CV'den kesin sonuç çıkarma. Gerekirse hangi bilginin eksik olduğunu belirt.
+
+İş tanımı bir ölçütü zorunlu mu tercih edilen mi diye açıkça belirtmiyorsa, rapor bunu belirsiz olarak işaretlemeli; model kendi başına sınıf atamamalıdır.

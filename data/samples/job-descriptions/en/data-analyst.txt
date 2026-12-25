@@ -1,0 +1,16 @@
+DATA ANALYST — FICTIONAL JOB DESCRIPTION
+
+We are seeking a junior data analyst to prepare clear, reliable reports for internal teams.
+
+Required:
+- Write basic SQL queries to retrieve and summarize relational data.
+- Clean and validate spreadsheet or tabular data.
+- Explain findings clearly to non-technical colleagues.
+- Document assumptions and data-quality issues.
+
+Preferred:
+- Experience with Python for data analysis.
+- Experience building dashboards with a business-intelligence tool.
+- Familiarity with basic descriptive statistics.
+
+Responsibilities include preparing recurring reports, checking source data, and answering analysis requests.

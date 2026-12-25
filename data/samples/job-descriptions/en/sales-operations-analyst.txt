@@ -1,0 +1,16 @@
+SALES OPERATIONS ANALYST — FICTIONAL JOB DESCRIPTION
+
+We are seeking a sales operations analyst to support a small business-development team.
+
+Required:
+- Maintain accurate customer and opportunity records in a CRM system.
+- Prepare spreadsheet summaries of sales activity and pipeline status.
+- Coordinate routine information requests with sales colleagues.
+- Communicate data limitations and reporting assumptions.
+
+Preferred:
+- Use SQL to retrieve or reconcile business data.
+- Build recurring dashboards in a business-intelligence tool.
+- Experience documenting sales processes or CRM workflows.
+
+Responsibilities include checking records, preparing weekly reports, and helping improve reporting consistency.

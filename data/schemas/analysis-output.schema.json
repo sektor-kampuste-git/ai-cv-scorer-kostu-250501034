@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/ai-cv-scorer/analysis-output.schema.json",
+  "title": "CV-to-job documented evidence comparison",
+  "description": "Human-reviewed evidence extraction only; not a candidate ability or hiring score. Unknown fields are tolerated and ignored by the application.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["summary", "criteria"],
+  "properties": {
+    "summary": {
+      "type": "string",
+      "description": "Non-core model text. The application accepts strings of any length, shortens values over 1200 characters, and supplies a localized fallback for missing, blank, non-string, or placeholder values. The application keeps nonblank, non-placeholder strings up to 1200 characters, shortens longer strings, and supplies a localized fallback for missing, blank, non-string, or placeholder values."
+    },
+    "criteria": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 30,
+      "items": { "$ref": "#/$defs/criterion" }
+    },
+    "limitations": {
+      "description": "Optional non-core notes. The application retains valid text values and ignores malformed shapes or non-text items."
+    },
+    "notes": {
+      "description": "Optional alias for limitations. The application retains valid text values and ignores malformed shapes or non-text items."
+    }
+  },
+  "$defs": {
+    "criterion": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["requirement", "priority", "status", "evidence", "explanation"],
+      "properties": {
+        "requirement": { "type": "string", "minLength": 1, "maxLength": 250 },
+        "priority": { "enum": ["required", "preferred", "unspecified"] },
+        "status": { "enum": ["evidence_found", "partial", "not_stated", "human_review"] },
+        "evidence": { "type": "string", "maxLength": 600 },
+        "explanation": { "type": "string", "maxLength": 600 }
+      }
+    }
+  }
+}

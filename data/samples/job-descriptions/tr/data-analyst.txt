@@ -1,0 +1,16 @@
+VERİ ANALİSTİ — KURMACA İŞ İLANI
+
+Ekipler için anlaşılır ve güvenilir raporlar hazırlayacak junior bir veri analisti arıyoruz.
+
+Zorunlu:
+- İlişkisel verilerden bilgi almak ve özetlemek için temel SQL sorguları yazmak.
+- Tablo veya elektronik tablo verilerini temizlemek ve doğrulamak.
+- Bulguları teknik olmayan ekip arkadaşlarına açıkça anlatmak.
+- Varsayımları ve veri kalitesi sorunlarını belgelemek.
+
+Tercih edilen:
+- Veri analizi için Python deneyimi.
+- Bir iş zekâsı aracıyla gösterge paneli hazırlama deneyimi.
+- Temel betimsel istatistik bilgisi.
+
+Görevler düzenli rapor hazırlama, kaynak veriyi kontrol etme ve analiz taleplerini yanıtlamayı içerir.

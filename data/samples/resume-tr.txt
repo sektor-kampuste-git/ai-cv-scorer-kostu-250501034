@@ -1,0 +1,17 @@
+ÖRNEK ADAY — Tamamen kurmaca CV
+
+PROFİL
+Java ve web servisleri geliştirme üzerine çalışan yazılım geliştirici.
+
+DENEYİM
+Yazılım Geliştirici, Örnek Teknoloji (2023–2025)
+- Java ve Spring Boot ile REST API uç noktaları geliştirdim.
+- PostgreSQL veritabanında SQL sorguları ve veri raporları hazırladım.
+- JUnit ile birim testleri yazdım ve kod incelemelerine katıldım.
+- Git kullanarak ekip içinde geliştirme yaptım.
+
+PROJELER
+- React ile küçük bir yönetim paneli geliştirdim.
+
+EĞİTİM
+Bilgisayar Mühendisliği lisans eğitimi, Örnek Üniversite (2019–2023)

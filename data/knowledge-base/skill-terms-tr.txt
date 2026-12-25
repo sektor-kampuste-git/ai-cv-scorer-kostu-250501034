@@ -1,0 +1,14 @@
+# Türkçe ve İngilizce teknik beceri terimleri
+
+Bu sözlük, terimleri tanımaya yardımcı olur. Bir eş anlamlı terimin bulunması tek başına adayın beceriyi bildiğini kanıtlamaz; olumlu değerlendirme için CV'de ilgili kullanım veya deneyim ifadesi gerekir.
+
+- **Postgres** ve **PostgreSQL** aynı ilişkisel veritabanı ürününü ifade eder.
+- **REST API** ve **RESTful API**, çoğu iş tanımında aynı API yaklaşımını anlatır.
+- **Unit test**, **unit testing** ve **birim testi**, yazılımın birimlerini ayrı ayrı doğrulama pratiğine işaret eder.
+- **Code review**, **pull request review** ve **kod incelemesi** ilişkili iş akışlarıdır. Yalnızca Git bilmek, kod incelemesi deneyimini kanıtlamaz.
+- **Git** bir sürüm kontrol sistemidir; **GitHub** ise Git depoları ve iş akışları sunan bir barındırma platformudur. Birinin belirtilmesi diğerindeki deneyimi otomatik olarak kanıtlamaz.
+- **Spring Boot**, Spring ekosistemindeki belirli bir çerçevedir. CV'deki genel bir “Spring” ifadesi tek başına Spring Boot deneyimini doğrulamaz.
+- **SQL** bir sorgulama dilidir; SQL bilmek belirli bir veritabanı ürününde üretim deneyimini tek başına kanıtlamaz.
+- **CI/CD**, sürekli entegrasyon ve dağıtım iş akışlarını anlatır. Yalnızca bir CI aracı adının geçmesi, tüm CI/CD sürecinde deneyim olduğunu göstermez.
+
+İş tanımı veya CV farklı bir teknoloji sürümünü, uzmanlık düzeyini ya da bağlamı açıkça belirtiyorsa bu ayrımı koru; sözlükteki genel eşleştirmeyle ayrıntı uydurma.

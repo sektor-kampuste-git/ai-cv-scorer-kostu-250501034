@@ -1,0 +1,77 @@
+# Çok alanlı Türkçe ve İngilizce beceri terimleri
+
+Bu sözlük farklı iş alanlarındaki yaygın terimleri tanımaya yardımcı olur. Bir terimin veya eş anlamlısının CV'de geçmesi beceriyi kanıtlamaz; CV'deki ilgili görev, kapsam, seviye ve bağlam gerekir. Aşağıdaki ayrımları koru; lisans, diploma, kıdem, süre veya sonuç çıkarımı yapma.
+
+## Yazılım, veri, bulut ve güvenlik
+
+- **Frontend / front-end** yazılımın kullanıcıya görünen kısmıyla; **backend / back-end** sunucu tarafıyla ilgilidir. **Full-stack** genellikle ikisini de kapsar; yalnızca bir taraftaki örnekten full-stack deneyimi çıkarma.
+- **UI (kullanıcı arayüzü)** ve **UX (kullanıcı deneyimi)** ilişkili fakat ayrı alanlardır. UI çalışması tek başına UX araştırması veya kullanılabilirlik testi deneyimini kanıtlamaz.
+- **API geliştirme** ile **API entegrasyonu** farklı görevlerdir: API yazmak, başka bir API'yi kullanmakla aynı değildir.
+- **Yazılım testi**, **kalite güvencesi (QA)** ve **kalite kontrolü (QC)** bazı bağlamlarda örtüşür ancak her rolde aynı kapsam değildir.
+- **Birim testi (unit test)**, **entegrasyon testi (integration test)** ve **uçtan uca test (end-to-end test)** farklı test kapsamlarıdır. Genel “test” ifadesi her birini bildiğini kanıtlamaz.
+- **Sürekli entegrasyon (CI)** ve **sürekli teslim/dağıtım (CD)** CI/CD'nin ilişkili parçalarıdır; bir araç adı tüm hattı yönetme deneyimini kanıtlamaz.
+- **Git** sürüm kontrolüdür; **GitHub** ve **GitLab** depo barındırma ve işbirliği iş akışları sağlar. Birindeki deneyim diğerini otomatik olarak kanıtlamaz.
+- **SQL** sorgulama dilidir; **PostgreSQL**, **MySQL** ve **SQL Server** veritabanı ürünleridir. Genel SQL kullanımı belirli bir üründe üretim deneyimi olduğunu göstermez.
+- **İş zekâsı (BI)**, **raporlama** ve **veri analitiği** ilişkilidir. Dashboard yapmak tek başına istatistiksel analiz veya veri mühendisliği deneyimi değildir.
+- **ETL/ELT**, veri hattı ve veri görselleştirme farklı faaliyetlerdir. **Power BI** ve **Tableau** BI araçlarıdır; tüm analitik çalışmaların eş anlamlısı değildir.
+- **Makine öğrenmesi (ML)** yapay zekânın (AI) bir alt alanıdır; AI ürünü kullanmak model geliştirme veya ML mühendisliği deneyimini kanıtlamaz.
+- **Bulut mimarisi**, bulut operasyonları ve bulutta barındırılan uygulamayı kullanmak farklı deneyim düzeyleridir. Belirtilmişse platformu ve yapılan işi koru.
+- **Siber güvenlik**, **bilgi güvenliği**, sızma testi ve güvenlik operasyonları ilişkili ama farklı alanlardır. Yetki veya sertifika varsayma.
+
+## Satış, iş geliştirme, pazarlama ve müşteri operasyonları
+
+- **Satış operasyonları (sales operations / sales ops)** satış süreçlerini ve raporlamayı destekler; **satış planlama (sales planning)** hedef ve planları belirler veya koordine eder. CV kanıtı olmadan aynı sayma.
+- **Satış tahmini (sales forecasting)** gelecekteki satışları tahmin eder; **talep planlama (demand planning)** ürün/hizmet talebini, bazen arz girdileriyle birlikte tahmin eder. Her rolde eş anlamlı değillerdir.
+- **Hedef gerçekleşmesi (quota/target attainment)** belirtilen hedefe göre performanstır; CV yeterli rakam ve bağlam vermiyorsa kendin hesaplama.
+- **Satış fırsat hattı yönetimi (sales pipeline management)** fırsatları takip eder; genel müşteri ilişkileri yönetimiyle aynı değildir.
+- **Müşteri/hesap yönetimi (account management)** ve **ana müşteri yönetimi (key account management)** ilişkilidir; sıradan müşteri iletişiminden ana müşteri kapsamı çıkarma.
+- **CRM** müşteri ve satış ilişkilerini yönetir; **ERP** daha geniş kurumsal süreçleri destekler. Birini bilmek diğerini veya SAP gibi belirli ürünü bildiğini kanıtlamaz.
+- **Müşteri desteği/hizmeti (customer support/service)** sorun çözer; **müşteri başarısı (customer success)** genellikle benimseme ve süreklilik değerine odaklanır. Ünvan yerine görevleri karşılaştır.
+- **Pazar araştırması**, **pazarlama stratejisi**, **kampanya yürütme** ve **pazarlama analitiği** ayrı faaliyetlerdir. Kampanya adı tek başına ölçüm veya strateji sahipliğini kanıtlamaz.
+- **Fiyatlandırma**, **promosyon planlama** ve **gelir yönetimi** örtüşebilir; CV'de gerçek sorumluluk ve karar yetkisini ara.
+- **Paydaş yönetimi**, müzakere, iletişim ve ikna geniş beceri ifadeleridir; iş unvanı bunların kanıtı değildir.
+
+## Finans, muhasebe ve idari işler
+
+- **Defter tutma (bookkeeping)** işlemleri kaydeder; **muhasebe (accounting)** daha geniş sınıflandırma ve raporlama sorumlulukları içerebilir. Veri girişinden dönem kapama, denetim veya vergi uzmanlığı çıkarma.
+- **Borç hesapları (accounts payable / AP)** ve **alacak hesapları (accounts receivable / AR)** ayrı iş akışlarıdır.
+- **Mutabakat (reconciliation)** kayıtları karşılaştırır; tek başına dış **denetim (audit)** veya güvence çalışması değildir.
+- **Bütçeleme**, **finansal planlama**, **nakit akışı tahmini** ve **finansal analiz** ilişkili ancak farklı faaliyetlerdir. CV'nin kullandığı kapsamı koru.
+- **Bordro (payroll)** idaresi, genel insan kaynakları yönetimiyle aynı değildir.
+- **Vergi hazırlığı**, vergi uyumu ve hukuki/vergi danışmanlığı farklı kapsam ve gerektiğinde yetki/ruhsat gerektirir; yetki varsayma.
+- **Satın alma (procurement)** tedarik ve satın almayı kapsar; stok ve depo operasyonlarıyla ilişkili fakat aynı değildir.
+
+## Eğitim, öğretmenlik ve öğrenme tasarımı
+
+- **Ders planlama (lesson planning)**, **müfredat geliştirme (curriculum development)** ve **öğretim tasarımı (instructional design)** ilişkili fakat farklı çalışmalardır.
+- **Sınıf yönetimi (classroom management)** okul yöneticiliği veya öğrenci danışmanlığıyla aynı değildir.
+- **Biçimlendirici değerlendirme (formative assessment)** öğretim sırasında öğrenmeyi izler; **sonuç değerlendirmesi (summative assessment)** bir kontrol noktasında veya sonunda öğrenmeyi değerlendirir.
+- **Farklılaştırılmış öğretim (differentiated instruction)** öğretimi uyarlamaktır; tek başına özel eğitim ruhsatını veya bireyselleştirilmiş eğitim planı yeterliliğini kanıtlamaz.
+- **Öğrenme yönetim sistemi (LMS)** yöneticiliği ve çevrimiçi öğretim farklı görevlerdir.
+- **Özel ders**, sınıf öğretmenliği, öğretmen eğitimi ve akademik danışmanlık farklı kapsamlardır. Öğretmenlik sertifikası, diploma ve branş yetkisi CV'de açıkça yazmalı ve insan tarafından doğrulanmalıdır.
+
+## Sağlık ve bakım hizmetleri
+
+- **Hasta bakımı (patient care)**, **klinik kayıt (clinical documentation)**, **triyaj (triage)** ve **bakım koordinasyonu (care coordination)** farklı görevleri anlatır; kapsamı aynen koru.
+- Sağlık alanındaki ünvan, kurs veya destek rolü klinik ruhsatı, bağımsız uygulama yetkisini, tanı koyma veya tedavi deneyimini kanıtlamaz. Yetkinlik ve belgeler yetkili insan tarafından doğrulanmalıdır.
+- **Sağlık yönetimi** ile klinik uygulama farklıdır. İdari deneyimden klinik beceri çıkarma.
+
+## Tedarik zinciri, üretim ve mühendislik
+
+- **Tedarik zinciri koordinasyonu**, **lojistik**, **satın alma**, **stok kontrolü** ve **depo operasyonları** bağlantılı ama farklı işlevlerdir.
+- **Üretim planlama** ve **talep planlama**, arzın ve talebin farklı taraflarını koordine eder; tek beceriye indirgeme.
+- **Kalite güvencesi (QA)** planlı süreçlere; **kalite kontrolü (QC)** çıktıların denetim/testine odaklanır. Yerel kullanım değişebilir; CV'nin kendi ifadesini koru.
+- **Lean**, **Six Sigma** ve **sürekli iyileştirme** ilişkili yöntemlerdir, aynı sertifika değildir. Katılımdan kuşak/belt veya sertifika çıkarma.
+- **CAD**, teknik çizim ve mühendislik tasarımı ilişkili araç/görevlerdir; belirtilmişse kullanılan yazılımı ve işi ayır.
+- **Önleyici bakım**, onarım ve güvenilirlik mühendisliği aynı kapsam değildir; aynı ekipman üzerinde çalışmaları bunları eş anlamlı yapmaz.
+
+## Tasarım, medya, insan kaynakları ve proje çalışmaları
+
+- **Grafik tasarım**, **görsel tasarım**, **UX araştırması**, **UI tasarımı** ve **içerik tasarımı** ilişkili ama farklı rollerdir.
+- **Wireframe**, **prototip** ve **kullanılabilirlik testi** tasarım sürecinin farklı aşamalarıdır.
+- **İşe alım/yetenek kazanımı**, **çalışan ilişkileri**, **İK operasyonları** ve **insan analitiği** farklı insan kaynakları işlevleridir.
+- **Proje yönetimi** belirli bir projenin teslimini koordine eder; **ürün yönetimi** ürünün yönü ve yaşam döngüsünü ele alır. Ünvanları eş anlamlı sayma.
+- **Agile**, **Scrum** ve **Kanban** ilişkili yaklaşım/çerçevelerdir. Toplantılara katılmak kolaylaştırıcılık veya ekip liderliği deneyimini kanıtlamaz.
+- **Uyum/compliance**, belirli kurallara uymayı anlatır; hukuki uzmanlık veya hukuki danışmanlık yetkisi anlamına gelmez.
+
+Belirtilen araçları, sertifikaları, beceri seviyelerini, tarihleri ve sonuçları aynen koru. Ölçütleri iş ilanı belirler. Bu sözlük yeni şart yaratmamalı, terim yokluğunu yetersizlik kanıtı saymamalı, CV'den birebir kanıt ve insan incelemesinin yerini almamalıdır.

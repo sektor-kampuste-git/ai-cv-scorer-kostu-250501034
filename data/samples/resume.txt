@@ -1,0 +1,16 @@
+Jordan Lee
+
+SUMMARY
+Junior software developer with two years of experience building backend services.
+
+EXPERIENCE
+Software Developer, Example Labs (2024–2026)
+- Built REST APIs using Java and Spring Boot.
+- Wrote unit tests with JUnit and worked with PostgreSQL.
+- Collaborated with a team using Git and code reviews.
+
+EDUCATION
+BSc in Computer Science, Example University, 2024
+
+PROJECTS
+- Created a small React dashboard for an academic project.
